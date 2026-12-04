@@ -34,6 +34,6 @@ Also frequently reads papers in LLM domains.
 ## 🗣️ My Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#6](https://github.com/Lapis0875/herdr-lazuli/pull/6) in [Lapis0875/herdr-lazuli](https://github.com/Lapis0875/herdr-lazuli)
-2. ℹ️ Assigned PR [#6](https://github.com/Lapis0875/herdr-lazuli/pull/6) in [Lapis0875/herdr-lazuli](https://github.com/Lapis0875/herdr-lazuli)
+1. 🎉 Merged PR [#8](https://github.com/Lapis0875/herdr-lazuli/pull/8) in [Lapis0875/herdr-lazuli](https://github.com/Lapis0875/herdr-lazuli)
+2. ℹ️ Assigned PR [#8](https://github.com/Lapis0875/herdr-lazuli/pull/8) in [Lapis0875/herdr-lazuli](https://github.com/Lapis0875/herdr-lazuli)
 <!--END_SECTION:activity-->

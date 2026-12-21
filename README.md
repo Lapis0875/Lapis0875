@@ -34,6 +34,6 @@ Also frequently reads papers in LLM domains.
 ## 🗣️ My Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#2](https://github.com/Lapis0875/herdr-relay/pull/2) in [Lapis0875/herdr-relay](https://github.com/Lapis0875/herdr-relay)
-2. 🎉 Merged PR [#1](https://github.com/Lapis0875/herdr-relay/pull/1) in [Lapis0875/herdr-relay](https://github.com/Lapis0875/herdr-relay)
+1. 🎉 Merged PR [#4](https://github.com/Lapis0875/herdr-relay/pull/4) in [Lapis0875/herdr-relay](https://github.com/Lapis0875/herdr-relay)
+2. ℹ️ Assigned PR [#4](https://github.com/Lapis0875/herdr-relay/pull/4) in [Lapis0875/herdr-relay](https://github.com/Lapis0875/herdr-relay)
 <!--END_SECTION:activity-->

@@ -34,6 +34,6 @@ Also frequently reads papers in LLM domains.
 ## 🗣️ My Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#54](https://github.com/ORCHI-TheWings/ORCHI-Backend/pull/54) in [ORCHI-TheWings/ORCHI-Backend](https://github.com/ORCHI-TheWings/ORCHI-Backend)
-2. ℹ️ Assigned PR [#13](https://github.com/ORCHI-TheWings/ORCHI-Docs/pull/13) in [ORCHI-TheWings/ORCHI-Docs](https://github.com/ORCHI-TheWings/ORCHI-Docs)
+1. 💪 Opened PR [#12](https://github.com/dbwofla11/paper_AgentCLI/pull/12) in [dbwofla11/paper_AgentCLI](https://github.com/dbwofla11/paper_AgentCLI)
+2. 🎉 Merged PR [#54](https://github.com/ORCHI-TheWings/ORCHI-Backend/pull/54) in [ORCHI-TheWings/ORCHI-Backend](https://github.com/ORCHI-TheWings/ORCHI-Backend)
 <!--END_SECTION:activity-->
